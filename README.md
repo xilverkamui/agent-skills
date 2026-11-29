@@ -33,7 +33,7 @@ the skill folder in `skills/`, so the skill itself stays portable.
 | `admin-assistant` | [`meeting-scheduler`](skills/meeting-scheduler), [`minutes-of-meeting`](skills/minutes-of-meeting) |
 | `content-creator` | [`content-stickman-cerita`](third-party/content-stickman-cerita), [`content-rid-animations`](third-party/content-rid-animations) (third-party) |
 | `learn-toolkit` | [`learn-tutor`](skills/learn-tutor) |
-| `lnk-toolkit` | [`lnk-team-weekly`](skills/lnk-team-weekly), [`lnk-visual-presentation`](skills/lnk-visual-presentation) |
+| `lnk-toolkit` | [`lnk-team-weekly`](skills/lnk-team-weekly), [`lnk-project-description`](skills/lnk-project-description), [`lnk-visual-presentation`](skills/lnk-visual-presentation) |
 | `push-skill-to-github` | [`push-skill-to-github`](skills/push-skill-to-github) |
 | `simple-suggestion` | [`simple-suggestion`](skills/simple-suggestion) |
 
