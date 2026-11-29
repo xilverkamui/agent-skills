@@ -33,9 +33,8 @@ the skill folder in `skills/`, so the skill itself stays portable.
 | `admin-assistant` | [`meeting-scheduler`](skills/meeting-scheduler), [`minutes-of-meeting`](skills/minutes-of-meeting) |
 | `content-creator` | [`content-stickman-cerita`](third-party/content-stickman-cerita), [`content-rid-animations`](third-party/content-rid-animations) (third-party) |
 | `learn-toolkit` | [`learn-tutor`](skills/learn-tutor) |
-| `lnk-toolkit` | [`lnk-team-weekly`](skills/lnk-team-weekly), [`lnk-project-description`](skills/lnk-project-description), [`lnk-visual-presentation`](skills/lnk-visual-presentation) |
+| `lnk-toolkit` | [`lnk-team-weekly`](skills/lnk-team-weekly), [`lnk-project-description`](skills/lnk-project-description), [`lnk-visual-presentation`](skills/lnk-visual-presentation), [`lnk-simple-suggestion`](skills/lnk-simple-suggestion) |
 | `push-skill-to-github` | [`push-skill-to-github`](skills/push-skill-to-github) |
-| `simple-suggestion` | [`simple-suggestion`](skills/simple-suggestion) |
 
 **Third-party note:** the two skills in `content-creator` are free downloads by *cuankreatifofficial* ([lynk.id](https://lynk.id/cuankreatifofficial/2l4jppqvpqgz)). The author published no license, so they are not under this repository's MIT license; see `LICENSE-NOTICE.md` in each folder.
 
@@ -45,6 +44,12 @@ the skill folder in `skills/`, so the skill itself stays portable.
 ```
 /plugin uninstall meeting-scheduler@xilverkamui-skills
 /plugin uninstall minutes-of-meeting@xilverkamui-skills
+```
+
+The single-skill plugin `simple-suggestion` was replaced by `lnk-simple-suggestion` inside `lnk-toolkit`. Uninstall the old one first:
+
+```
+/plugin uninstall simple-suggestion@xilverkamui-skills
 ```
 
 ### Organization profile

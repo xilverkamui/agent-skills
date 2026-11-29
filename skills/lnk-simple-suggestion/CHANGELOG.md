@@ -1,6 +1,11 @@
-# Changelog: simple-suggestion
+# Changelog: lnk-simple-suggestion
 
 Versioning follows the repository rules in [VERSIONING.md](https://github.com/xilverkamui/agent-skills/blob/main/VERSIONING.md).
+
+## [2.0.0] - 2026-11-29
+
+### Changed
+- Renamed from `simple-suggestion` to `lnk-simple-suggestion`, because the skill is specific to LNK (form FRM-DCI-001, QCDSM, ANAKONDA). Behaviour and output are unchanged. Anyone who installed the old name should reinstall under the new name.
 
 ## [1.0.0] - 2026-11-09
 

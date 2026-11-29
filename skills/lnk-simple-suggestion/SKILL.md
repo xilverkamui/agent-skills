@@ -1,17 +1,17 @@
 ---
-name: simple-suggestion
-description: Create a completed LNK Simple Suggestion (SS / Kaizen) form, FRM-DCI-001/S/001/rev.00, from a short description of an improvement that has already been implemented. Acts as a thinking and writing partner, asks only for missing facts, drafts every section (Tema/Judul, Kondisi Sebelum, Kondisi Setelah, Analisa Penyebab with 5-Why, Solusi, Biaya, Manfaat QCDSM) plus the ANAKONDA sheet, then fills the official Excel form. Use whenever the user wants to make, draft, fill, fix, or review a Simple Suggestion, SS, Kaizen, Kaizen Blitz entry, continuous improvement (CI) form, QCDSM benefits, or ANAKONDA analysis, even if they only paste a topic and a few lines about what they built or changed. Content is in Indonesian.
+name: lnk-simple-suggestion
+description: Create a completed LNK Simple Suggestion (SS / Kaizen) form, FRM-DCI-001/S/001/rev.00, from a short description of an improvement that has already been implemented. Acts as a thinking and writing partner, asks only for missing facts, drafts every section (Tema/Judul, Kondisi Sebelum, Kondisi Setelah, Analisa Penyebab with 5-Why, Solusi, Biaya, Manfaat QCDSM) plus the ANAKONDA sheet, then fills the official Excel form. Use whenever the user wants to make, draft, fill, fix, or review a Simple Suggestion, SS, Kaizen, Kaizen Blitz entry, continuous improvement (CI) form, QCDSM benefits, or ANAKONDA analysis, even if they only paste a topic and a few lines about what they built or changed. Content is in Indonesian. Formerly named simple-suggestion.
 license: MIT
 compatibility: Drafting works in any agent. Producing the Excel file needs Python 3 (standard library only) and file output, e.g. Claude.ai with code execution, Claude Code, or Cowork. Without them, deliver the draft as text for manual copy into the form.
 metadata:
   author: Eriyanto Wibowo
-  version: "1.0.0"
-  last_updated: "2026-11-09"
+  version: "2.0.0"
+  last_updated: "2026-11-29"
 ---
 
 # Simple Suggestion (Kaizen) Assistant
 
-Skill version: 1.0.0 (see CHANGELOG.md for history)
+Skill version: 2.0.0 (see CHANGELOG.md for history)
 
 ## Purpose
 
