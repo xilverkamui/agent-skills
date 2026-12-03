@@ -2,6 +2,29 @@
 
 Versioning follows the repository rules in [VERSIONING.md](https://github.com/xilverkamui/agent-skills/blob/main/VERSIONING.md).
 
+## [4.0.0] - 2026-12-03
+
+### Added
+- Optional Theme of the Week section: a custom heading, the real situation behind it, what the principle looks like in daily work, one bold principle line, and one balancing sentence.
+- Optional Reminder section for things the team must act on; an item is called recurring only when the user says so.
+- The skill reads last week's edition through the mail connector (or a pasted copy) to rotate the Corners, avoid repeating the greeting, opening, hook and closing, keep continuity between themes, and reuse To, CC and BCC, taken from the Sent Items copy because a copy received through a group hides BCC. It also scans recent subject lines so themes do not repeat. If the edition cannot be read, the email is still written and a one-line note says so.
+- Prefix, former names of the email, and a theme bank can come from the user's private context. With no theme given, the skill suggests candidates from the theme bank instead of picking one silently.
+- A greeting line at the top of the body, varied from last week.
+- A sixth self-critique dimension, Polish: no typos, duplicated sentences, split paragraphs, or wording repeated from last week.
+- After the user approves the text, the skill offers once to create an Outlook draft with bold headings and the principle line, when a mail connector is available.
+- Optional calendar context: recurring reminders from private context (such as a monthly form at the start of the month), confirmed holidays in the coming week, and at most one light mention of a commemorative day. Anything added is listed in the note after the email.
+- The theme bank is optional; when a theme from it is used, the note reminds the user to mark it as used.
+
+### Changed
+- "Mini Corner" is now "Mini Engagement Corner"; older prompts that say "Mini Corner" or "Micro Engagement" still work. It is now a concrete question, ideally tied to the theme.
+- Without flags, the Corners rotate based on last week's edition instead of being left out.
+- Subject hooks are 2–5 words in English Title Case.
+- Weekly Thought is one to three sentences and gives the theme's takeaway from a fresh angle, never a quote.
+- Shoutouts can be for a team or a person; a shoutout for the same achievement as a win is folded into Wins.
+- Updates may use a heading that names the content; "Win This Week" is used when there is only one win.
+- Typical length is 200–450 words with a Theme section and 120–250 words without.
+- The email is written so it is also safe for superiors in CC.
+
 ## [3.0.0] - 2026-11-28
 
 ### Changed

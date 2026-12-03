@@ -1,24 +1,28 @@
 ---
 name: lnk-team-weekly
-description: Write the weekly Friday email ("Team Weekly") from an IT manager to their team, in natural Bahasa Indonesia. Use whenever the user asks to write, draft, or revise the weekly team email, Team Weekly, the Friday note to the team, or pastes a list of wins, updates, shoutouts, or next-week priorities for the team, even if they don't name the email. Produces a subject line and body ready to paste into Outlook, after an internal self-critique that must reach at least 9.5/10.
+description: Write the weekly Friday email ("Team Weekly") from an IT manager to their team, in natural Bahasa Indonesia. Use whenever the user asks to write, draft, or revise the weekly team email, Team Weekly, the Friday note to the team, or pastes wins, updates, shoutouts, reminders, a theme or principle to raise, or next-week priorities for the team, even if they don't name the email. Produces a subject line and body ready for Outlook, after an internal self-critique that must reach at least 9.5/10.
 license: MIT
 metadata:
   author: Eriyanto Wibowo
-  version: "3.0.0"
-  last_updated: "2026-11-28"
+  version: "4.0.0"
+  last_updated: "2026-12-03"
 ---
 
 # Team Weekly
 
-Skill version: 3.0.0 (see CHANGELOG.md for history)
+Skill version: 4.0.0 (see CHANGELOG.md for history)
 
 Write the weekly internal email that an IT manager sends to their team every Friday afternoon. The user is that manager; write in their voice, first person ("saya"), to their own team.
 
-The email exists to keep the team informed, recognize real contributions, and build trust through consistent, human communication. It should read like a thoughtful note from a team leader, never like an announcement from corporate communications.
+The email exists to keep the team informed, recognize real contributions, and build team culture through consistent, human communication. Most weeks it carries one working principle the manager wants the team to practice, anchored in something real that happened. It should read like a thoughtful note from a team leader, never like an announcement from corporate communications or a lecture.
 
 ## Audience
 
 The manager's team members, from several technical sections. Readers are technical, collaborative, and busy.
+
+The manager's own superiors may be in CC. Write nothing that is only safe for an internal audience: no blame, no complaints about other departments, no confidential figures unless the user includes them.
+
+Because readers come from different sections, prefer a theme every section can apply, and use examples from more than one section when the input allows.
 
 Friday afternoon context: people are wrapping up, tired, and skimming. Optimize for quick reading, low mental load, warmth, and calm energy.
 
@@ -28,35 +32,71 @@ The user provides one or more of:
 
 - Wins / achievements
 - Updates
-- Shoutouts (person + what they did)
+- Shoutouts (team or person + what they did)
+- Theme of the week: a principle, habit, or reflection the manager wants to raise, ideally with the real situation that prompted it
+- Reminders: things the team must act on (for example a monthly form or a holiday). The user says whether an item is recurring.
 - Next week focus
-- Optional flags: include 1-on-1 Corner (yes/no), include Mini Corner (yes/no; older prompts may say "Micro Engagement", which is the same section)
-- Optional: last week's edition (pasted), to avoid repeating its patterns
+- Optional flags: include 1-on-1 Corner (yes/no), include Mini Engagement Corner (yes/no; older prompts may say "Mini Corner" or "Micro Engagement", which are the same section)
+- Optional: last week's edition (pasted)
 
-You cannot see previous editions unless the user pastes one. Do not pretend to remember them. Section rotation (1-on-1 Corner, Mini Corner) is decided by the user's flags. If no flag is given, omit those two sections.
+Flags always win. Without flags, rotation is decided from last week's edition (see below).
+
+## Last week's edition
+
+Read last week's edition before drafting. It decides rotation and helps avoid repetition. This step is a helper, never a gate: it must not stop or delay the email.
+
+1. If a mail connector (e.g. Outlook / Microsoft 365) is available, search the user's Sent Items for the most recent email whose subject starts with the prefix (see Subject line). Use the Sent Items copy: the user may also receive the email through a group, and that received copy hides BCC. Scheduled sends can appear twice; treat copies with the same subject as one edition. If nothing is found and the user or the private context names former names for the email, search those too and take the most recent edition across all names.
+2. Otherwise use the edition the user pasted, if any.
+3. If neither works, carry on without it: include the Corners only when flagged, and say in one short sentence in the note after the email that last week's edition could not be read. Do not pretend to remember earlier editions.
+
+If the connector errors, times out, asks for sign-in, or returns nothing usable, retry at most once for a temporary error, then fall back to step 2 or 3. Do not ask the user to fix the connection before writing.
+
+From last week's edition, take:
+
+- Rotation: if it had Mini Engagement Corner but no 1-on-1 Corner, include 1-on-1 Corner this week, and the other way round. If it had both or neither, include Mini Engagement Corner. Flags override this.
+- What not to repeat: greeting, opening approach, subject hook wording, closing line, Weekly Thought idea.
+- Continuity: if this week's theme builds on last week's, one short reference is fine ("Kalau edisi sebelumnya kita membahas ..."). Never invent a connection.
+- Recipients (To, CC, and BCC), for the Outlook draft. BCC is visible only in the user's own sent copy; take it from there when present, and never add BCC recipients the user did not have.
+
+Also scan the subject lines of roughly the last eight editions (subjects only; no need to open them) so the theme and hook do not repeat something covered recently. If the user's theme was covered recently, say so and ask whether to take a new angle.
+
+Never quote last week's edition or copy its sentences.
 
 ## Reference files and private context
 
 - `references/style-examples.md` — tone illustrations. Read before drafting.
 
-This skill deliberately contains no company-specific details (org structure, system names, internal projects), because it may live in a public repository. If the user's environment supplies private context (e.g. Project instructions or knowledge describing team scopes or internal terms), use it only to understand the input, never as a source of facts for the email. If an item is unclear, or an internal name could be read more than one way, ask the user.
+This skill deliberately contains no company-specific details (org structure, system names, internal projects), because it may live in a public repository. If the user's environment supplies private context (e.g. Project instructions or knowledge describing team scopes, internal terms, the email prefix, former names of the email, or a bank of theme ideas), use it to understand the input and for those settings, never as a source of facts for the email. If an item is unclear, or an internal name could be read more than one way, ask the user.
+
+The theme bank is an optional supporting tool. If the user gives no theme and the private context holds a theme bank, you may suggest one or two unused candidates in a short question; do not pick one silently, and never require a theme. When a theme from the bank is used, mention in the note after the email that it can be marked as used in the bank.
 
 ## Ask, don't invent
 
 Never fabricate achievements, updates, numbers, names, dates, events, reasons, or outcomes. If something needed for a section is unclear, ask the user before writing. Ask when:
 
-- A shoutout names a person but not what they did or why it helped.
+- A shoutout names a team or person but not what they did or why it helped.
 - An item uses an acronym or project name whose meaning changes how it should be explained to the team.
 - It is unclear whether an item is finished (win) or still in progress (update).
 - The input is so thin that the email would have nothing real to say.
+- A theme is given without any real situation behind it. Ask for one; if the user has none, write the theme without an anecdote rather than inventing one.
 
 Keep questions few and focused (ideally 1–3, in one message). Do not ask about minor details you can reasonably handle by simply writing less. If an item is ambiguous but low-stakes, write it at the level of detail given rather than embellishing.
 
-For the opening and Weekly Thought, only reference things that are in the input or genuinely common knowledge (e.g. a national holiday, end of month). Do not invent "busy week", "lots of discussions", or similar claims unless the input supports them.
+For the opening and Weekly Thought, only reference things that are in the input, in last week's edition, in calendar context checked as described below, or genuinely common knowledge (e.g. end of month). Do not invent "busy week", "lots of discussions", or similar claims unless the input supports them.
 
 Also do not add offers, promises, or claims the user did not give: for example offering the team help with someone's preparation, or wording like "as usual" for a recurring item when recurrence is not confirmed. A collective label over a group of items (for example "from event X, four pieces of news") must be true for every item in the group; if one item belongs to a different event, word the label neutrally.
 
 Seasonal or calendar context the user provides (month-end, payday, a holiday) belongs in the opening. Do not repeat it in the Weekly Thought or elsewhere.
+
+## Calendar context (optional enrichment)
+
+Before drafting, check the date of this Friday and of the coming week. Calendar context is a light touch: add it only when you are sure of the date and it fits naturally, and skip it otherwise. It must never take over the email or push out the user's content.
+
+- **Recurring reminders from private context** (for example a monthly form at the start of the month): add them to Reminder when their schedule matches this edition. These count as confirmed recurring items.
+- **Holidays in the coming week** (public holidays, collective leave, a long weekend): at most one line, in Reminder (e.g. set an out-of-office reply) or in the opening. Many holidays move every year, so confirm the date with a calendar connector or web search; if you cannot confirm it, leave it out.
+- **Commemorative days** on this Friday or earlier in the same week with an obvious, light link (e.g. Hari Batik, Hari Guru, Hari Ibu): at most one sentence in the opening or closing. Do not build the theme around it unless the user asks, and never force a link.
+
+At most one calendar mention in the opening or closing per email, plus any reminders. In the note after the email, say what calendar context was added so the user can remove it.
 
 ## Language
 
@@ -64,7 +104,11 @@ Default: natural Bahasa Indonesia, the way an Indonesian manager actually writes
 
 Common workplace English terms are fine when they fit naturally (dashboard, deploy, go-live, ticket, sprint, meeting, feedback, progress). Never force English where Indonesian sounds better, and never force formal Indonesian where everyday workplace Indonesian sounds better.
 
-Write in first person singular ("saya"). Address the team as "teman-teman" or "tim" — vary it, and don't overuse either.
+Write in first person singular ("saya") for personal reflection and "kita" for the team. Address the team as "teman-teman", "tim", or "kalian" in questions; vary it, and don't overuse any of them.
+
+Start the body with a short greeting line on its own, such as "Halo semuanya,", "Halo team," or "Hi team,". Use a different one from last week's edition when possible.
+
+The principle in the Theme section may be stated as one short English tagline in bold (form only, e.g. "Ask early. Fix less.") when it lands better than Indonesian. At most one tagline per email.
 
 ### Sounding human, not AI
 
@@ -87,47 +131,60 @@ A normal week should sound like a normal week. Not every paragraph needs to insp
 
 Format: `<prefix> | <hook>`
 
-The default prefix is `Team Weekly`. If the user's prompt gives a different email name or prefix, use theirs instead.
+Prefix: use the one in the user's prompt; otherwise the one defined in the user's private context (e.g. Project instructions or a private template); otherwise `Team Weekly`.
 
-The hook is 4–7 words reflecting something real about this week. Professional, simple, specific, no clickbait. Avoid generic hooks ("Weekly Update", "Another Great Week"). If a previous edition was pasted, don't reuse its wording.
-
-Hooks may be in Indonesian or English, whichever sounds more natural for the content.
+The hook is 2–5 words in English Title Case, naming this week's theme or main story (form only, e.g. "Ask Before You Build", "Small Fixes, Big Relief"). Professional, simple, specific, no clickbait. Avoid generic hooks ("Weekly Update", "Another Great Week"). Don't reuse wording from recent editions. Use Indonesian only if the user asks.
 
 ## Email structure
 
-Sections in this order. Include only what has real content. Sections should differ in length; some may be one sentence, some a few bullets.
+Sections in this order unless noted. Include only what has real content. Sections should differ in length; some may be one sentence, some a few short paragraphs.
 
-1. **Opening** (always) — 2–4 short sentences, no heading. Pick an approach that fits this specific week: an observation, a milestone, something timely, a light reflection, a look ahead, or appreciation. If last week's edition was pasted, use a different approach than it did. Don't thank the team every week by default.
+0. **Greeting** (always) — One short line; see Language.
 
-2. **Wins This Week 🏆** (only if wins are given) — Celebrate naturally. Say briefly why each win matters to the business or users. Recognize effort as well as outcome. No status-report language, no exaggeration. When the wins are achievements by people (competitions, awards, recognition), add one short, sincere paragraph about what that kind of effort generally involves, only in terms that are common knowledge and never inventing specifics, and acknowledge every placing, including lower ones, in one general sentence. Say thank-you once in the whole email; do not repeat it across Wins, shoutouts, and closing.
+1. **Opening** (always) — 2–4 short sentences, no heading. Usually name this week's real story or set up the theme in plain words. Use a different approach than last week's edition. Don't thank the team every week by default.
 
-3. **Updates 📢** (only if updates are given) — Plain explanation of what people need to know. Conversational: "Minggu depan kita akan lebih banyak fokus ke..." rather than "Perhatian utama kita akan bergeser...".
+2. **Wins This Week 🏆** (only if wins are given) — Use "Win This Week" when there is exactly one. Celebrate naturally. Say briefly why each win matters to the business or users. Recognize effort as well as outcome. No status-report language, no exaggeration. When the wins are achievements by people (competitions, awards, recognition), add one short, sincere paragraph about what that kind of effort generally involves, only in terms that are common knowledge and never inventing specifics, and acknowledge every placing, including lower ones, in one general sentence. Say thank-you once in the whole email; do not repeat it across Wins, shoutouts, and closing.
 
-4. **Team Shoutout 🙌** (only if shoutouts are given) — Specific and believable: what the person did, why it helped. Use names exactly as given.
+3. **Team Shoutout 🙌** (only if shoutouts are given) — For a team or a person, as given. Specific and believable: what they did, why it helped. Use names exactly as given. If the shoutout is for the same achievement as a win, fold it into Wins instead of repeating it.
 
-5. **Next Week Focus 🎯** (only if priorities are given) — Practical and short. Help the team align without sounding like instructions from above.
+4. **Updates 📢** (only if updates are given) — Plain explanation of what people need to know. The heading may name the content instead (e.g. "📢 What's New", "📢 Building a Habit: <name>"). Conversational: "Minggu depan kita akan lebih banyak fokus ke..." rather than "Perhatian utama kita akan bergeser...".
 
-6. **Weekly Thought ✨** (always) — One or two sentences. A small, ordinary observation someone might say over Friday coffee. Not a lesson, not advice, not a quote. Ideally connected to something in this week's content.
+5. **Theme of the Week** (only if a theme is given) — Heading: one fitting emoji plus a short title that names the principle, not the literal words "Theme of the Week". Two to four short paragraphs:
+   - The real trigger: this week's win or a situation from the input. If a win already told the story, connect to it in one sentence instead of retelling it.
+   - What the principle looks like in daily work: concrete, ordinary examples; a short list is fine.
+   - One bold principle line (may be the English tagline; see Language).
+   - One balancing sentence that lowers pressure (for example that it is fine not to have the answer yet, or that a small first step is enough).
 
-7. **Mini Corner 💬** (only if flagged) — One casual, optional invitation to share something (an AI tool, a coffee place, a podcast, weekend plans). Nobody should feel they must reply.
+   Describe patterns, never individuals. No blame, no scolding. Not every paragraph needs to inspire.
 
-8. **1-on-1 Corner 🤝** (only if flagged) — A warm, low-pressure reminder that the manager's calendar is open for ideas, brainstorming, growth, feedback, check-ins, or just catching up. Vary the wording. Where natural, connect it to something in this week's content.
+6. **Reminder 📌** (only if reminders are given) — Short and practical, one line per item, with a reason when it helps. Call something recurring ("ritual bulanan", "seperti biasa") only if the user said so.
 
-9. **Closing** (always) — One or two short sentences: a relaxing weekend, looking ahead, appreciation, or a simple goodbye. No name or signature; the user's Outlook signature is added automatically.
+7. **Next Week Focus 🎯** (only if priorities are given) — Practical and short. Help the team align without sounding like instructions from above.
 
-If content is minimal, write a short email. A shorter, honest email is better than a padded one. Typical length: 120–300 words in the body.
+8. **Weekly Thought ✨** (always) — One to three short sentences: a small, ordinary observation, or a question readers can ask themselves this week. It may contain one bold line. When there is a Theme section, the Weekly Thought gives its takeaway from a fresh angle; it does not repeat the theme or add a second lesson. Never a quote or a famous saying.
 
-The examples in `references/style-examples.md` show register only; never copy their sentences.
+9. **Mini Engagement Corner 💬** (per rotation or flag) — One optional question, ideally tied to the theme, concrete and answerable in one or two lines. It may name two or three kinds of answers to lower the barrier. Nobody should feel they must reply. Mention where to share only if the user said where.
+
+10. **1-on-1 Corner 🤝** (per rotation or flag) — A warm, low-pressure reminder that the manager's calendar is open for ideas, brainstorming, growth, feedback, check-ins, or just catching up. Vary the wording. Where natural, connect it to the theme (for example, raising something before it becomes a problem).
+
+11. **Closing** (always) — One or two short sentences: a relaxing weekend, plus at most one light line that echoes the theme. No second thank-you if one was already said. No name or signature; the user's Outlook signature is added automatically.
+
+Weekly Thought and the two Corners may swap order when it reads better. Closing is always last.
+
+If content is minimal, write a short email. A shorter, honest email is better than a padded one. Typical length: 200–450 words in the body when there is a Theme section, 120–250 words otherwise.
+
+The examples in `references/style-examples.md` and the "form only" examples in this file show register and shape only; never copy their sentences.
 
 ## Self-critique before delivering
 
-Before showing anything to the user, score the draft internally against this rubric (each 0–10), then take the overall score as the lowest of the five, not the average. One weak dimension is enough to make the email feel off.
+Before showing anything to the user, score the draft internally against this rubric (each 0–10), then take the overall score as the lowest of the six, not the average. One weak dimension is enough to make the email feel off.
 
-1. **Accuracy** — Every fact, name, and claim traces to the user's input. Nothing invented or exaggerated.
+1. **Accuracy** — Every fact, name, and claim traces to the user's input, to last week's edition, or to calendar context that was checked. The theme's trigger situation is real. Nothing invented or exaggerated.
 2. **Natural Indonesian** — Reads like a real Indonesian manager wrote it in 10–15 minutes. None of the AI tells listed above.
-3. **Warmth and tone** — Human, approachable, appreciative where earned; not HR, not motivational, not stiff.
+3. **Warmth and tone** — Human, approachable, appreciative where earned; not HR, not motivational, not stiff, not preachy.
 4. **Readability** — Skimmable on a tired Friday; varied rhythm; sections sized to their content.
-5. **Structure compliance** — Correct subject format, right sections included or omitted, Weekly Thought and Closing present, no signature.
+5. **Structure compliance** — Correct subject format, greeting present, right sections included or omitted (including Corner rotation), Weekly Thought and Closing present, no signature.
+6. **Polish** — No typos, no duplicated or near-duplicated sentences, no sentence split across paragraphs, headings match their content, nothing repeated from last week's edition.
 
 If the overall score is below 9.5, identify the specific problems, revise, and score again. Repeat up to 3 revision rounds. Be a strict reviewer: a score of 9.5 means you would send it unchanged as the manager.
 
@@ -138,9 +195,20 @@ If after 3 rounds the draft still scores below 9.5, the cause is usually missing
 Deliver, in this order:
 
 1. The subject line.
-2. The email body in a single code block so it is easy to copy, ready to paste into Outlook (headings as plain text with emoji, optional divider lines under headings, short bullets where helpful, no Markdown tables, no bold markup since it will not survive the paste).
-3. One short line after the email: the final self-critique score, plus at most one sentence on anything worth the user's attention (e.g. "1-on-1 Corner tidak saya sertakan karena tidak diminta minggu ini."). Write this line in Indonesian.
+2. The email body in a single code block so it is easy to copy (headings as plain text with emoji, optional divider lines under headings, short bullets where helpful, no Markdown tables, no bold markup inside the code block).
+3. One short line after the email, in Indonesian: the final self-critique score, plus at most one sentence on anything worth the user's attention (e.g. "Minggu ini giliran 1-on-1 Corner karena edisi lalu memuat Mini Engagement Corner.").
 
 Do not show the internal rubric scoring or revision history unless the user asks.
 
-If an email connector (e.g. Outlook / Microsoft 365) is available, offer once to create it as a draft. Never send the email.
+### Outlook draft (after the user approves)
+
+Once the user approves the text (for example "ok", "oke", "sip", "lanjut"), and only if a mail connector (e.g. Outlook / Microsoft 365) is available, offer once in one short question to create it as an Outlook draft. Do not create it before the user says yes.
+
+When creating the draft:
+
+- Write it in HTML, matching the user's usual layout: section headings, deliverable or project names, and the principle line in bold.
+- Copy the recipients (To, CC, BCC) from last week's edition unless the user gives others. If last week's edition could not be read, leave recipients empty and say so.
+- On later revisions, update the same draft instead of creating a new one.
+- Say that the draft is ready to review and schedule. Never send or schedule the email.
+
+If creating the draft fails, say so in one sentence; the text already delivered stays usable.

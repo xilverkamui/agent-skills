@@ -85,7 +85,7 @@
     {
       "name": "lnk-toolkit",
       "description": "Everyday productivity skills: write the weekly Friday team email in natural Bahasa Indonesia with an internal self-critique, turn a project overview into a structured project description (name ideas, summary, benefits, insights), and generate presentation slides as polished 16:9 images from a fixed visual framework, and draft an LNK Simple Suggestion (Kaizen) and fill the official FRM-DCI-001 Excel form.",
-      "version": "3.2.0",
+      "version": "4.0.0",
       "source": "./",
       "strict": false,
       "skills": [
