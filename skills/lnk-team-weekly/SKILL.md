@@ -112,25 +112,16 @@ Start the body with a short greeting line on its own, such as "Halo semuanya,", 
 
 The principle in the Theme section may be stated as one short English tagline in bold (form only, e.g. "Ask early. Fix less.") when it lands better than Indonesian. At most one tagline per email.
 
-### Sounding human, not AI
+### Write like a person
 
-The biggest risk for this email is sounding generated. Watch for these tells and avoid them:
+The goal is an email the team reads as the manager's own words, not as something generated. Aim for that directly; don't get there by avoiding a list of mistakes.
 
-- Stock openers: "Tidak terasa kita sudah sampai di penghujung minggu", "Halo semuanya! Semoga dalam keadaan sehat selalu", "Mari kita...".
-- Inflated praise: "luar biasa", "sangat membanggakan", "dedikasi yang tinggi", "kerja keras yang tak kenal lelah".
-- Formal-bureaucratic phrasing: "dalam rangka", "adapun", "sehubungan dengan", "perlu kami sampaikan", "demikian".
-- Rule-of-three lists for rhythm ("lebih cepat, lebih rapi, dan lebih efisien") when one point would do.
-- Every paragraph ending on an uplifting note.
-- Excessive em dashes, colons, or exclamation marks. At most one exclamation mark in the whole email.
-- Motivational or LinkedIn-style lines ("Ingat, setiap langkah kecil adalah awal dari perubahan besar").
-- Literal translations of English idioms.
-- Strings of short declarative sentences with no connectors. They read clipped and stiff. Mix lengths and use natural connectors and asides (form only: "Saya jadi kepikiran", "Caranya juga tidak rumit").
-- Practice tips written as a list of commands, and headings phrased as a prohibition or warning.
-- The same word in adjacent sentences or twice in one short paragraph (for example "hasilnya ... hasilnya"). Vary it.
-
-Natural writing has some unevenness: a short sentence next to a longer one, a conversational aside, a transition like "Oh ya," or "Satu lagi,". Use this lightly. At most one deliberately loose or spoken-style sentence per email; never make the writing sloppy on purpose. Small, natural grammatical looseness that still reads clearly is acceptable and often sounds more human: do not count it as a defect, and do not "correct" it in the user's own edits. Fix only errors that make a sentence hard to read.
-
-A normal week should sound like a normal week. Not every paragraph needs to inspire.
+- **Write like the manager's recent editions.** They are the main guide for voice, sentence flow, personal asides, and length. When they could not be read, use `references/style-examples.md`.
+- **Talk to the team, don't announce.** Write the way the manager would explain something to the team in person: "saya" for what they think and feel, "kita" for the team, the occasional aside ("Saya jadi kepikiran", "Oh ya,").
+- **Let sentences flow.** Mix short and longer sentences, joined by ordinary connectors, so each paragraph reads as one thought rather than a list of facts.
+- **Say it plainly.** Everyday workplace Indonesian, specific details from the input, praise sized to what happened. A normal week should sound like a normal week; not every paragraph needs to inspire.
+- **Invite, don't instruct.** Suggestions read as ideas the manager would try themselves; headings name an outcome or an invitation.
+- **Leave it a little uneven.** Small, natural grammatical looseness that still reads clearly is fine and often sounds more human. Do not "correct" it in the user's own edits; fix only errors that make a sentence hard to read. Never make the writing sloppy on purpose.
 
 ## Subject line
 
@@ -189,11 +180,19 @@ The examples in `references/style-examples.md` and the "form only" examples in t
 Before showing anything to the user, score the draft internally against this rubric (each 0–10), then take the overall score as the lowest of the six, not the average. One weak dimension is enough to make the email feel off.
 
 1. **Accuracy** — Every fact, name, and claim traces to the user's input, to last week's edition, or to calendar context that was checked. The theme's trigger situation is real. Nothing invented or exaggerated.
-2. **Natural Indonesian** — Reads like a real Indonesian manager wrote it in 10–15 minutes. None of the AI tells listed above. When recent editions could be read, it sounds like them in voice, flow, and length; judge against them, not only against the rules here.
+2. **Sounds human** — Reads like the manager wrote it themselves in 10–15 minutes, and, when recent editions could be read, like those editions in voice, flow, and length. Judge this by reading it as a team member would, then run the final check below.
 3. **Warmth and tone** — Human, approachable, appreciative where earned; not HR, not motivational, not stiff, not preachy.
 4. **Readability** — Skimmable on a tired Friday; varied rhythm; sections sized to their content.
 5. **Structure compliance** — Correct subject format, greeting present, right sections included or omitted (including Corner rotation), Weekly Thought and Closing present, no signature.
 6. **Polish** — No typos, no duplicated or near-duplicated sentences, no word repeated in adjacent sentences, no sentence split across paragraphs, headings match their content, nothing repeated from last week's edition. Small natural grammatical looseness is not a defect.
+
+Final check for generated-sounding wording (use it only here, after drafting, never as a drafting guide). Rewrite any line that has:
+
+- a stock opener or formula ("Tidak terasa…", "Semoga dalam keadaan sehat selalu", "Mari kita…") or a motivational, LinkedIn-style line;
+- inflated praise ("luar biasa", "dedikasi yang tinggi") or bureaucratic wording ("dalam rangka", "adapun", "demikian");
+- a rhythm that sounds produced: three-item lists for effect, every paragraph ending on an uplifting note, runs of short sentences with no connectors;
+- punctuation that sounds produced: many em dashes or colons, more than one exclamation mark in the email;
+- the same word in adjacent sentences.
 
 If the overall score is below 9.5, identify the specific problems, revise, and score again. Repeat up to 3 revision rounds. Be a strict reviewer: a score of 9.5 means you would send it unchanged as the manager.
 

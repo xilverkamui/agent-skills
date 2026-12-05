@@ -13,7 +13,8 @@ Versioning follows the repository rules in [VERSIONING.md](https://github.com/xi
 - New style examples: clipped vs. flowing sentences, section transitions, Event / season tone, theme headings and practice tips, Win reactions, and Mini Engagement framing.
 
 ### Changed
-- New AI tells: strings of short sentences without connectors, practice tips written as commands, headings phrased as warnings, and the same word in adjacent sentences.
+- "Sounding human, not AI" is now "Write like a person": positive guidance to write like the manager's recent editions, talk to the team rather than announce, let sentences flow, say it plainly, invite rather than instruct, and leave the writing a little uneven. The list of AI tells is shortened to a five-point final check inside the self-critique and is no longer a drafting guide.
+- The self-critique dimension "Natural Indonesian" is now "Sounds human" and is judged by reading the draft as a team member would.
 - Theme practice is written as prose by default; bullets only for parallel items, never as commands. Theme headings are invitations or outcomes. When an Event section covers a related topic, the two take different angles.
 - Mini Engagement questions tie to the theme's main message and normalize the situation instead of putting individuals on the spot.
 - Effort paragraphs for people's achievements invite readers to picture the challenge instead of asserting claims the input does not support.
