@@ -2,6 +2,25 @@
 
 Versioning follows the repository rules in [VERSIONING.md](https://github.com/xilverkamui/agent-skills/blob/main/VERSIONING.md).
 
+## [4.1.0] - 2026-12-05
+
+### Added
+- Optional Event / season section for a moment the manager wants to talk about with a message behind it (for example year-end leave planning). It sits between Updates and the Theme, is written as support rather than instructions, and keeps one-line actions in Reminder.
+- Voice calibration: the skill also reads one or two editions before last week's and matches the manager's voice, flow, and typical length. Self-critique judges the draft against those editions, not only against the rules.
+- Wins include at least one sentence of the manager's own reaction in first person.
+- A one-sentence bridge when the email moves to an unrelated topic, instead of a forced link.
+- Guidance for revisions: name the causes when a draft feels off, and when the user sends their own edit, say what is better in it and suggest only small fixes for repetition or clarity.
+- New style examples: clipped vs. flowing sentences, section transitions, Event / season tone, theme headings and practice tips, Win reactions, and Mini Engagement framing.
+
+### Changed
+- "Sounding human, not AI" is now "Write like a person": positive guidance to write like the manager's recent editions, talk to the team rather than announce, let sentences flow, say it plainly, invite rather than instruct, and leave the writing a little uneven. The list of AI tells is shortened to a five-point final check inside the self-critique and is no longer a drafting guide.
+- The self-critique dimension "Natural Indonesian" is now "Sounds human" and is judged by reading the draft as a team member would.
+- Theme practice is written as prose by default; bullets only for parallel items, never as commands. Theme headings are invitations or outcomes. When an Event section covers a related topic, the two take different angles.
+- Mini Engagement questions tie to the theme's main message and normalize the situation instead of putting individuals on the spot.
+- Effort paragraphs for people's achievements invite readers to picture the challenge instead of asserting claims the input does not support.
+- With three or more content sections, length aims for about 350–450 words; the manager's recent editions are the better guide when available.
+- Small, natural grammatical looseness is acceptable, is not scored as a Polish defect, and is kept in the user's own edits.
+
 ## [4.0.0] - 2026-12-03
 
 ### Added
