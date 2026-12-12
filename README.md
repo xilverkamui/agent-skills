@@ -32,11 +32,14 @@ the skill folder in `skills/`, so the skill itself stays portable.
 |---|---|
 | `admin-assistant` | [`meeting-scheduler`](skills/meeting-scheduler), [`minutes-of-meeting`](skills/minutes-of-meeting) |
 | `content-creator` | [`content-stickman-cerita`](third-party/content-stickman-cerita), [`content-rid-animations`](third-party/content-rid-animations) (third-party) |
+| `everyday-toolkit` | [`humanizer`](third-party/humanizer) (third-party) |
 | `learn-toolkit` | [`learn-tutor`](skills/learn-tutor) |
 | `lnk-toolkit` | [`lnk-team-weekly`](skills/lnk-team-weekly), [`lnk-project-description`](skills/lnk-project-description), [`lnk-visual-presentation`](skills/lnk-visual-presentation), [`lnk-simple-suggestion`](skills/lnk-simple-suggestion) |
 | `push-skill-to-github` | [`push-skill-to-github`](skills/push-skill-to-github) |
 
 **Third-party note:** the two skills in `content-creator` are free downloads by *cuankreatifofficial* ([lynk.id](https://lynk.id/cuankreatifofficial/2l4jppqvpqgz)). The author published no license, so they are not under this repository's MIT license; see `LICENSE-NOTICE.md` in each folder.
+
+**Humanizer note:** `humanizer` in `everyday-toolkit` is by [blader](https://github.com/blader/humanizer) and is MIT-licensed under its own license file. It is vendored unchanged; run `python scripts/vendor.py update humanizer` to pull the latest upstream version.
 
 **Migrating:** the single-skill plugins `meeting-scheduler` and `minutes-of-meeting` were replaced by
 `admin-assistant`. Uninstall them before installing `admin-assistant`, so the same skill is not installed twice:
