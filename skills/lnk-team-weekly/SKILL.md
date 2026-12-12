@@ -4,13 +4,13 @@ description: Write the weekly Friday email ("Team Weekly") from an IT manager to
 license: MIT
 metadata:
   author: Eriyanto Wibowo
-  version: "4.1.0"
-  last_updated: "2026-12-05"
+  version: "4.2.0"
+  last_updated: "2026-12-12"
 ---
 
 # Team Weekly
 
-Skill version: 4.1.0 (see CHANGELOG.md for history)
+Skill version: 4.2.0 (see CHANGELOG.md for history)
 
 Write the weekly internal email that an IT manager sends to their team every Friday afternoon. The user is that manager; write in their voice, first person ("saya"), to their own team.
 
@@ -67,6 +67,7 @@ Never quote last week's edition or copy its sentences.
 ## Reference files and private context
 
 - `references/style-examples.md` — tone illustrations. Read before drafting.
+- `references/indonesian-ai-tells.md` — Indonesian patterns that make a draft sound generated. Read during the Humanizer pass, after drafting, never as a drafting guide.
 
 This skill deliberately contains no company-specific details (org structure, system names, internal projects), because it may live in a public repository. If the user's environment supplies private context (e.g. Project instructions or knowledge describing team scopes, internal terms, the email prefix, former names of the email, or a bank of theme ideas), use it to understand the input and for those settings, never as a source of facts for the email. If an item is unclear, or an internal name could be read more than one way, ask the user.
 
@@ -175,6 +176,18 @@ If content is minimal, write a short email. A shorter, honest email is better th
 
 The examples in `references/style-examples.md` and the "form only" examples in this file show register and shape only; never copy their sentences.
 
+## Humanizer pass
+
+After the first full draft and before the self-critique, remove generated-sounding wording from the email body. This is a helper, never a gate: it must not stop or delay the email.
+
+1. **Use the humanizer skill if one is available in this session** (for example `humanizer`). Load it and run it in its embedded mode on the body only, never on the subject line. If the manager's recent editions could be read, pass them as the voice sample: the humanizer matches a sample over its own patterns. If it is not available, go straight to step 2 and add one short clause to the note after the email saying the humanizer was not available. Never ask the user to install it before writing.
+2. **Apply `references/indonesian-ai-tells.md`.** The humanizer's patterns and examples are written for English, so the Indonesian list covers what it misses. Where the two disagree, the manager's own voice wins.
+3. **Check the result against the draft before keeping it:**
+   - Every fact, name, number, date, and claim is still there, and nothing new was added. The rules in "Ask, don't invent" still apply: the humanizer may suggest adding a specific detail, but only a detail that is in the input.
+   - Section order, headings with their emoji, the bold principle line, the greeting, and the closing are intact, and there is still no signature.
+   - The draft still sounds like the manager's editions, not like a generic "human" voice. If a rewritten sentence is flatter or less like them than the original, keep the original wording.
+4. Do not run the humanizer a second time on later revision rounds; fix the specific sentence instead.
+
 ## Self-critique before delivering
 
 Before showing anything to the user, score the draft internally against this rubric (each 0–10), then take the overall score as the lowest of the six, not the average. One weak dimension is enough to make the email feel off.
@@ -186,7 +199,7 @@ Before showing anything to the user, score the draft internally against this rub
 5. **Structure compliance** — Correct subject format, greeting present, right sections included or omitted (including Corner rotation), Weekly Thought and Closing present, no signature.
 6. **Polish** — No typos, no duplicated or near-duplicated sentences, no word repeated in adjacent sentences, no sentence split across paragraphs, headings match their content, nothing repeated from last week's edition. Small natural grammatical looseness is not a defect.
 
-Final check for generated-sounding wording (use it only here, after drafting, never as a drafting guide). Rewrite any line that has:
+Final check for generated-sounding wording (use it only here, after drafting, never as a drafting guide; `references/indonesian-ai-tells.md` has the full list). Rewrite any line that has:
 
 - a stock opener or formula ("Tidak terasa…", "Semoga dalam keadaan sehat selalu", "Mari kita…") or a motivational, LinkedIn-style line;
 - inflated praise ("luar biasa", "dedikasi yang tinggi") or bureaucratic wording ("dalam rangka", "adapun", "demikian");
