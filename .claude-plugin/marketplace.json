@@ -58,6 +58,29 @@
       ]
     },
     {
+      "name": "everyday-toolkit",
+      "description": "General-purpose skills that are not tied to any organization. Currently: humanizer, which rewrites AI-sounding text so it reads like the writer without changing what it says. Third-party skill by blader (MIT), packaged here with attribution; see third-party/humanizer/UPSTREAM.md.",
+      "version": "4.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./third-party/humanizer"
+      ],
+      "author": {
+        "name": "blader"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "writing",
+        "editing",
+        "humanizer",
+        "ai writing",
+        "draft",
+        "rewrite"
+      ]
+    },
+    {
       "name": "learn-toolkit",
       "description": "Learning tools for students: an adaptive math and science tutor for SMP grades 8-9 (national curriculum, mixed with Cambridge Lower Secondary) that guides with hints and step-by-step reasoning, in Bahasa Indonesia by default.",
       "version": "1.0.0",
