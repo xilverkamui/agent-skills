@@ -2,6 +2,16 @@
 
 Versioning follows the repository rules in [VERSIONING.md](https://github.com/xilverkamui/agent-skills/blob/main/VERSIONING.md).
 
+## [4.2.0] - 2026-12-12
+
+### Added
+- Humanizer pass between the first draft and the self-critique. When a humanizer skill is available, it runs on the email body only (never the subject line), using the manager's recent editions as the voice sample. Without it, the email is still written and the note after the email says so.
+- New reference `references/indonesian-ai-tells.md`: Indonesian patterns that make a draft sound generated (contrast formulas, repeating closers, stock openers, bureaucratic wording, inflated praise, lists of three, connector habits, punctuation, translated-sounding phrasing), plus what to keep untouched.
+- After the pass, the draft is checked against the original: facts, names, section order, headings, the bold principle line, greeting, and closing stay intact, and the manager's own voice wins over a rewrite that sounds flatter.
+
+### Changed
+- The final check in the self-critique now points to the full Indonesian list.
+
 ## [4.1.0] - 2026-12-05
 
 ### Added
