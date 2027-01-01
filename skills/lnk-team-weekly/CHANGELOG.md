@@ -2,6 +2,16 @@
 
 Versioning follows the repository rules in [VERSIONING.md](https://github.com/xilverkamui/agent-skills/blob/main/VERSIONING.md).
 
+## [5.0.0] - 2027-01-01
+
+### Changed
+- The skill is now an entry point. The rules, structure, settings, style examples, and self-critique live in the user's private second brain, which is the single source of truth; the skill loads and follows them. The email itself is written the same way as in 4.2.0.
+- The skill now needs access to the second brain. Without it, the skill says so and asks for the file instead of writing from older rules.
+- Requests to change the weekly rules now go to the second brain, not to this skill.
+
+### Removed
+- The bundled rules and the references `style-examples.md` and `indonesian-ai-tells.md`, which moved to the second brain.
+
 ## [4.2.0] - 2026-12-12
 
 ### Added
